@@ -30,11 +30,11 @@ bamID=$(sed -n ${SLURM_ARRAY_TASK_ID}p /filepath/id_list)
 
 # Define the input BAM file
 in_bam=/filepath/$bamID.Aligned.sortedByCoord.out.bam 
-in_genome=/data/lea_lab/arneram/hg38.fa
+in_genome=/filepath/hg38.fa
 
 # 28 mil variants
 in_variants=/filepath/1000G_phase1.snps.high_confidence.hg38.vcf.gz
-gatk=/nobackup/lea_lab/petersrm/mSTARR/gatk-4.1.4.0
+gatk=/filepath/gatk-4.1.4.0
 
 # Extract the shortened sample name
 sampleID=$(sed -n ${SLURM_ARRAY_TASK_ID}p /filepath/id_list)

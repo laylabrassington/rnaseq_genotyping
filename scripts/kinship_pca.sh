@@ -1,6 +1,7 @@
 #create PCA and relatedness matrix (relationship inference)
 #need to be in directory w/ "plink_hwe_filtered" from script "processing_rnaseq_genotypes.sh"
 #will have to adjust plink filters to match your data, values here are just examples 
+#can most likely be run just on command line without a job submission
 
 #filtering
 /filepath/plink_linux_x86_64_20220402/plink --noweb --bfile plink_hwe_filtered --geno 0.3 --maf 0.005 --make-bed --out plink_final_filtered
